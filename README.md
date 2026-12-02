@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-30 by Bank of Sierra Leone — 23 rates. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-01 by Bank of Sierra Leone — 23 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | SLE | reference | 6.2415 |
-| AUD | SLE | reference | 15.1774 |
-| CAD | SLE | reference | 16.0669 |
-| CHF | SLE | reference | 27.3251 |
-| CNY | SLE | reference | 3.4459 |
+| AED | SLE | reference | 6.2442 |
+| AUD | SLE | reference | 15.2594 |
+| CAD | SLE | reference | 16.084 |
+| CHF | SLE | reference | 27.3299 |
+| CNY | SLE | reference | 3.4455 |
 | CVE | SLE | reference | 0.2272 |
-| DKK | SLE | reference | 3.3482 |
-| EUR | SLE | reference | 25.0226 |
-| GBP | SLE | reference | 29.9783 |
+| DKK | SLE | reference | 3.3492 |
+| EUR | SLE | reference | 25.0326 |
+| GBP | SLE | reference | 29.9878 |
 | GHS | SLE | reference | 1.9347 |
 | GMD | SLE | reference | 0.3076 |
-| HKD | SLE | reference | 2.9266 |
+| HKD | SLE | reference | 2.9263 |
 | JPY | SLE | reference | 0.1436 |
-| KWD | SLE | reference | 77.5636 |
+| KWD | SLE | reference | 77.588 |
 | LRD | SLE | reference | 0.1396 |
 | NGN | SLE | reference | 0.0168 |
-| NOK | SLE | reference | 2.3306 |
-| SAR | SLE | reference | 6.1098 |
-| SEK | SLE | reference | 2.2264 |
-| USD | SLE | reference | 22.9236 |
-| XDR | SLE | reference | 30.7566 |
+| NOK | SLE | reference | 2.3419 |
+| SAR | SLE | reference | 6.1111 |
+| SEK | SLE | reference | 2.2384 |
+| USD | SLE | reference | 22.9352 |
+| XDR | SLE | reference | 30.7722 |
 | XOF | SLE | reference | 0.0382 |
-| ZAR | SLE | reference | 1.3156 |
+| ZAR | SLE | reference | 1.326 |
 
 </details>
 
