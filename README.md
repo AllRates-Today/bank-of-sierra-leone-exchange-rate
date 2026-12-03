@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Bank of Sierra Leone — 23 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by Bank of Sierra Leone — 23 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | SLE | reference | 6.2442 |
-| AUD | SLE | reference | 15.2594 |
-| CAD | SLE | reference | 16.084 |
-| CHF | SLE | reference | 27.3299 |
-| CNY | SLE | reference | 3.4455 |
-| CVE | SLE | reference | 0.2272 |
-| DKK | SLE | reference | 3.3492 |
-| EUR | SLE | reference | 25.0326 |
-| GBP | SLE | reference | 29.9878 |
-| GHS | SLE | reference | 1.9347 |
-| GMD | SLE | reference | 0.3076 |
-| HKD | SLE | reference | 2.9263 |
-| JPY | SLE | reference | 0.1436 |
-| KWD | SLE | reference | 77.588 |
-| LRD | SLE | reference | 0.1396 |
-| NGN | SLE | reference | 0.0168 |
-| NOK | SLE | reference | 2.3419 |
-| SAR | SLE | reference | 6.1111 |
-| SEK | SLE | reference | 2.2384 |
-| USD | SLE | reference | 22.9352 |
-| XDR | SLE | reference | 30.7722 |
-| XOF | SLE | reference | 0.0382 |
-| ZAR | SLE | reference | 1.326 |
+| AED | SLE | reference | 6.2468 |
+| AUD | SLE | reference | 15.2186 |
+| CAD | SLE | reference | 16.0881 |
+| CHF | SLE | reference | 27.0462 |
+| CNY | SLE | reference | 3.4447 |
+| CVE | SLE | reference | 0.2265 |
+| DKK | SLE | reference | 3.3353 |
+| EUR | SLE | reference | 24.9253 |
+| GBP | SLE | reference | 29.878 |
+| GHS | SLE | reference | 1.9264 |
+| GMD | SLE | reference | 0.3061 |
+| HKD | SLE | reference | 2.9276 |
+| JPY | SLE | reference | 0.1425 |
+| KWD | SLE | reference | 77.3039 |
+| LRD | SLE | reference | 0.1397 |
+| NGN | SLE | reference | 0.0166 |
+| NOK | SLE | reference | 2.341 |
+| SAR | SLE | reference | 6.1131 |
+| SEK | SLE | reference | 2.2289 |
+| USD | SLE | reference | 22.9451 |
+| XDR | SLE | reference | 30.7717 |
+| XOF | SLE | reference | 0.0381 |
+| ZAR | SLE | reference | 1.3174 |
 
 </details>
 
