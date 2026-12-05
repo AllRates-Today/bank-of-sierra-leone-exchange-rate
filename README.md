@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-03 by Bank of Sierra Leone — 23 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-04 by Bank of Sierra Leone — 23 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | SLE | reference | 6.2509 |
-| AUD | SLE | reference | 15.2101 |
-| CAD | SLE | reference | 16.096 |
-| CHF | SLE | reference | 26.9951 |
-| CNY | SLE | reference | 3.4479 |
-| CVE | SLE | reference | 0.2269 |
-| DKK | SLE | reference | 3.324 |
-| EUR | SLE | reference | 24.842 |
-| GBP | SLE | reference | 29.7608 |
-| GHS | SLE | reference | 1.9257 |
-| GMD | SLE | reference | 0.3102 |
-| HKD | SLE | reference | 2.9309 |
-| JPY | SLE | reference | 0.1429 |
-| KWD | SLE | reference | 77.0007 |
-| LRD | SLE | reference | 0.14 |
+| AED | SLE | reference | 6.3269 |
+| AUD | SLE | reference | 15.264 |
+| CAD | SLE | reference | 16.2737 |
+| CHF | SLE | reference | 27.2056 |
+| CNY | SLE | reference | 3.4835 |
+| CVE | SLE | reference | 0.2254 |
+| DKK | SLE | reference | 3.3591 |
+| EUR | SLE | reference | 25.1027 |
+| GBP | SLE | reference | 30.0404 |
+| GHS | SLE | reference | 1.9441 |
+| GMD | SLE | reference | 0.309 |
+| HKD | SLE | reference | 2.9665 |
+| JPY | SLE | reference | 0.1443 |
+| KWD | SLE | reference | 77.7242 |
+| LRD | SLE | reference | 0.1406 |
 | NGN | SLE | reference | 0.0166 |
-| NOK | SLE | reference | 2.3302 |
-| SAR | SLE | reference | 6.1184 |
-| SEK | SLE | reference | 2.2141 |
-| USD | SLE | reference | 22.96 |
-| XDR | SLE | reference | 30.7228 |
-| XOF | SLE | reference | 0.0381 |
-| ZAR | SLE | reference | 1.3204 |
+| NOK | SLE | reference | 2.3374 |
+| SAR | SLE | reference | 6.1901 |
+| SEK | SLE | reference | 2.228 |
+| USD | SLE | reference | 23.2376 |
+| XDR | SLE | reference | 31.0663 |
+| XOF | SLE | reference | 0.0379 |
+| ZAR | SLE | reference | 1.3267 |
 
 </details>
 
