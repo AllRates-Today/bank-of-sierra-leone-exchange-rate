@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Bank of Sierra Leone — 23 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by Bank of Sierra Leone — 23 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | SLE | reference | 6.3143 |
-| AUD | SLE | reference | 15.2419 |
-| CAD | SLE | reference | 16.2688 |
-| CHF | SLE | reference | 27.1232 |
-| CNY | SLE | reference | 3.4743 |
-| CVE | SLE | reference | 0.2276 |
-| DKK | SLE | reference | 3.3667 |
-| EUR | SLE | reference | 25.1605 |
-| GBP | SLE | reference | 30.1095 |
-| GHS | SLE | reference | 1.9676 |
-| GMD | SLE | reference | 0.3086 |
-| HKD | SLE | reference | 2.9611 |
-| JPY | SLE | reference | 0.1444 |
-| KWD | SLE | reference | 77.903 |
-| LRD | SLE | reference | 0.1425 |
-| NGN | SLE | reference | 0.0168 |
-| NOK | SLE | reference | 2.3427 |
-| SAR | SLE | reference | 6.1766 |
-| SEK | SLE | reference | 2.2401 |
-| USD | SLE | reference | 23.1906 |
-| XDR | SLE | reference | 31.0383 |
+| AED | SLE | reference | 6.3193 |
+| AUD | SLE | reference | 15.2945 |
+| CAD | SLE | reference | 16.2897 |
+| CHF | SLE | reference | 27.1403 |
+| CNY | SLE | reference | 3.4765 |
+| CVE | SLE | reference | 0.2281 |
+| DKK | SLE | reference | 3.3739 |
+| EUR | SLE | reference | 25.217 |
+| GBP | SLE | reference | 30.2288 |
+| GHS | SLE | reference | 1.9406 |
+| GMD | SLE | reference | 0.3116 |
+| HKD | SLE | reference | 2.9643 |
+| JPY | SLE | reference | 0.144 |
+| KWD | SLE | reference | 78.2117 |
+| LRD | SLE | reference | 0.1431 |
+| NGN | SLE | reference | 0.0167 |
+| NOK | SLE | reference | 2.3534 |
+| SAR | SLE | reference | 6.181 |
+| SEK | SLE | reference | 2.2418 |
+| USD | SLE | reference | 23.2092 |
+| XDR | SLE | reference | 31.0261 |
 | XOF | SLE | reference | 0.0383 |
-| ZAR | SLE | reference | 1.3359 |
+| ZAR | SLE | reference | 1.3317 |
 
 </details>
 
