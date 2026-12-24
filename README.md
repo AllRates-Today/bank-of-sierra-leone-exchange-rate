@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Bank of Sierra Leone — 23 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-24 by Bank of Sierra Leone — 23 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | SLE | reference | 6.4313 |
-| AUD | SLE | reference | 15.3472 |
-| CAD | SLE | reference | 16.4486 |
-| CHF | SLE | reference | 27.2852 |
-| CNY | SLE | reference | 3.5229 |
-| CVE | SLE | reference | 0.2296 |
-| DKK | SLE | reference | 3.3785 |
-| EUR | SLE | reference | 25.2546 |
-| GBP | SLE | reference | 30.1856 |
-| GHS | SLE | reference | 1.9662 |
-| GMD | SLE | reference | 0.311 |
-| HKD | SLE | reference | 3.0139 |
-| JPY | SLE | reference | 0.146 |
-| KWD | SLE | reference | 78.0998 |
-| LRD | SLE | reference | 0.1465 |
+| AED | SLE | reference | 6.4201 |
+| AUD | SLE | reference | 15.3606 |
+| CAD | SLE | reference | 16.4184 |
+| CHF | SLE | reference | 27.2552 |
+| CNY | SLE | reference | 3.5298 |
+| CVE | SLE | reference | 0.2287 |
+| DKK | SLE | reference | 3.368 |
+| EUR | SLE | reference | 25.1764 |
+| GBP | SLE | reference | 30.0883 |
+| GHS | SLE | reference | 1.974 |
+| GMD | SLE | reference | 0.3147 |
+| HKD | SLE | reference | 3.0088 |
+| JPY | SLE | reference | 0.1456 |
+| KWD | SLE | reference | 77.8482 |
+| LRD | SLE | reference | 0.1461 |
 | NGN | SLE | reference | 0.0169 |
-| NOK | SLE | reference | 2.3717 |
-| SAR | SLE | reference | 6.2963 |
-| SEK | SLE | reference | 2.246 |
-| USD | SLE | reference | 23.6203 |
-| XDR | SLE | reference | 31.415 |
-| XOF | SLE | reference | 0.0386 |
-| ZAR | SLE | reference | 1.3264 |
+| NOK | SLE | reference | 2.3676 |
+| SAR | SLE | reference | 6.2841 |
+| SEK | SLE | reference | 2.2431 |
+| USD | SLE | reference | 23.5802 |
+| XDR | SLE | reference | 31.3617 |
+| XOF | SLE | reference | 0.0384 |
+| ZAR | SLE | reference | 1.3288 |
 
 </details>
 
